@@ -1,0 +1,8 @@
+- [ ] Research/Design a 'Gold & Lily' premium design system.
+- [ ] Update index.css with high-end typography and dynamic backgrounds.
+- [ ] Redesign ProposalPage as a 'Hero Experience' with magnetic buttons.
+- [ ] Transform SurpriseGrid into interactive 'Gift Cards' with 3D tilt.
+- [ ] Overhaul FinalSurprise with a Lily Confetti reveal.
+- [ ] Redesign AudioPlayer as a Luxe Disc Player.
+- [ ] Recursively update all duplicate component files.
+- [ ] Verify the entire immersive experience.
